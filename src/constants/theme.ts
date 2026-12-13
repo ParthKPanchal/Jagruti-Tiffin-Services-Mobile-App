@@ -24,7 +24,25 @@ export const Colors = {
   },
 } as const;
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+/**
+ * Jagruti Tiffin brand colours (orange + green). Used by the login/sign-up
+ * screens and buttons. Change them here to restyle the whole app.
+ */
+export const Brand = {
+  orange: '#F97316', // main buttons
+  orangeDark: '#C2410C', // pressed buttons
+  green: '#15803D', // titles, links, success messages
+  greenLight: '#DCFCE7', // success message background
+  cream: '#FFF7ED', // page background
+  white: '#FFFFFF',
+  text: '#1F2937',
+  textMuted: '#6B7280',
+  border: '#E5E7EB',
+  error: '#DC2626',
+  errorLight: '#FEE2E2',
+} as const;
+
+export type ThemeColor =keyof typeof Colors.light & keyof typeof Colors.dark;
 
 export const Fonts = Platform.select({
   ios: {
