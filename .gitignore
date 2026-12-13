@@ -41,3 +41,14 @@ example
 # generated native folders
 /ios
 /android
+
+# Supabase keys and other secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Windows
+Thumbs.db
+
+# Claude Code personal settings
+.claude/settings.local.json
